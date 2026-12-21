@@ -12,9 +12,11 @@ same listener, authenticated tunnel and native Mac backend:
 | Apple Calendar | `https://mcp.example.com/apple/calendar` | `calendar_` | 6 |
 | Apple Contacts | `https://mcp.example.com/apple/contacts` | `contacts_` | 3 |
 | Apple iCloud Drive | `https://mcp.example.com/apple/icloud` | `icloud_` | 16 |
+| Apple Voice Memos | `https://mcp.example.com/apple/voicememos` | `voicememos_` | 3 |
 
 Replace the example hostname with the deployment's hostname. No separate Swift
-process, macOS permission grant or iCloud root configuration is needed per URL.
+process, macOS permission grant or iCloud root configuration is needed per URL
+(Voice Memos needs Full Disk Access once for the shared app host).
 These routes are remote-gateway connections; native HTTP `/mcp` and stdio retain
 the full catalog.
 

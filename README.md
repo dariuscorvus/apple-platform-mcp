@@ -1,6 +1,6 @@
 # Apple Platform MCP
 
-Apple Platform MCP exposes 51 tools for six macOS services through stdio,
+Apple Platform MCP exposes 54 tools for seven macOS services through stdio,
 native HTTP, and the authenticated remote gateway. macOS manages account
 credentials, permissions, and iCloud synchronization.
 
@@ -14,10 +14,12 @@ credentials, permissions, and iCloud synchronization.
 | Calendar | 6 | Calendars, search, occurrences, conflicts, allowlisted creation, creation outcomes |
 | Contacts | 3 | Containers, bounded search, individual contact reads |
 | iCloud Drive | 16 | Configured-root browse/search/read, chunked uploads, folders, copy, move, rename, Trash |
+| Voice Memos | 3 | Read-only list, title/transcript search, Apple transcripts of iPhone recordings synced via iCloud |
 
 See [MCP API](Documentation/MCP-API.md), [Notes](Documentation/Notes.md),
 [Calendar](Documentation/Calendar.md), [Contacts](Documentation/Contacts.md),
-and [iCloud Files](Documentation/iCloud-Files.md) for contracts and limits.
+[iCloud Files](Documentation/iCloud-Files.md) and [Voice Memos](Documentation/VoiceMemos.md)
+for contracts and limits.
 Mail search uses native metadata predicates; [details](Documentation/Mail-Search.md).
 Mail attachment export/sending is not part of this release. Notes do not support
 editing existing notes, locked notes or attachment extraction. Calendar does not
@@ -27,7 +29,8 @@ not document contents; package documents remain opaque.
 ## Recommended client connections
 
 Use separate connections at `/apple/mail`, `/apple/reminders`, `/apple/notes`,
-`/apple/calendar`, `/apple/contacts`, and `/apple/icloud`. Each advertises and
+`/apple/calendar`, `/apple/contacts`, `/apple/icloud`, and `/apple/voicememos`.
+Each advertises and
 accepts only its area's tools through one shared authenticated gateway/backend.
 Enable only the areas needed for the task. The configured legacy endpoint keeps
 its full catalog for compatibility. See [service-connection best practices](Documentation/Service-Connections.md)

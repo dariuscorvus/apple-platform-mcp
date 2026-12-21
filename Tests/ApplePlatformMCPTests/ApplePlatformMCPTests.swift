@@ -629,7 +629,8 @@ struct MCPToolCatalogTests {
           "mail_archive_message",
           "mail_trash_message",
           "mail_update_message",
-        ]).union(ICloudToolCatalog.tools.map(\.name)))
+        ]).union(ICloudToolCatalog.tools.map(\.name))
+        .union(VoiceMemosMCPTools.tools.map(\.name)))
     #expect(
       MCPToolCatalog.tools.first(where: { $0.name == "mail_send_message" })?.annotations
         .readOnlyHint

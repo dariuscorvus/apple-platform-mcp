@@ -7,6 +7,7 @@ export const APPLE_AREAS = [
   { name: "calendar", title: "Apple Calendar", path: "/apple/calendar", toolPrefix: "calendar_" },
   { name: "contacts", title: "Apple Contacts", path: "/apple/contacts", toolPrefix: "contacts_" },
   { name: "icloud", title: "Apple iCloud Drive", path: "/apple/icloud", toolPrefix: "icloud_" },
+  { name: "voicememos", title: "Apple Voice Memos", path: "/apple/voicememos", toolPrefix: "voicememos_" },
 ] as const;
 
 export type AppleArea = (typeof APPLE_AREAS)[number];
