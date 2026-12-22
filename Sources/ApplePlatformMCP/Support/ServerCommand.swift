@@ -11,6 +11,8 @@ public enum ApplePlatformMCPCommand: Equatable, Sendable {
   case doctorNotes
   case doctorContacts
   case doctorCalendar
+  case update(checkOnly: Bool)
+  case version
   case serve(
     transport: ApplePlatformMCPTransport,
     configurationURL: URL? = nil
@@ -44,6 +46,22 @@ public enum ApplePlatformMCPCommand: Equatable, Sendable {
           "Usage: apple-platform-mcp doctor [--request-automation|--request-reminders|--request-notes|--request-calendar|--request-contacts]"
         )
       }
+
+    case "--update":
+      switch Array(arguments.dropFirst()) {
+      case []:
+        return .update(checkOnly: false)
+      case ["--check"]:
+        return .update(checkOnly: true)
+      default:
+        throw MailError.invalidInput("Usage: apple-platform-mcp --update [--check]")
+      }
+
+    case "--version":
+      guard arguments.count == 1 else {
+        throw MailError.invalidInput("Usage: apple-platform-mcp --version")
+      }
+      return .version
 
     case "serve":
       var serveArguments = Array(arguments.dropFirst())
@@ -80,7 +98,7 @@ public enum ApplePlatformMCPCommand: Equatable, Sendable {
 
     default:
       throw MailError.invalidInput(
-        "Usage: apple-platform-mcp [serve --transport stdio|streamable-http [--host 127.0.0.1 --port 8765] [--config /absolute/path]|doctor [--request-automation|--request-reminders|--request-notes|--request-calendar|--request-contacts]]"
+        "Usage: apple-platform-mcp [serve --transport stdio|streamable-http [--host 127.0.0.1 --port 8765] [--config /absolute/path]|doctor [--request-automation|--request-reminders|--request-notes|--request-calendar|--request-contacts]|--update [--check]|--version]"
       )
     }
   }

@@ -73,6 +73,12 @@ The signed app bundle is required when testing real Apple Events and Mail.app
 access. Follow [`Documentation/Permissions.md`](Documentation/Permissions.md)
 for the macOS permission boundary.
 
+## Updating
+
+`apple-platform-mcp --update` replaces the installed app with the latest signed
+release and restarts its services; `--update --check` only looks for one. See
+[Self-update](Documentation/Self-Update.md) for verification, rollback and limits.
+
 ## Remote deployment
 
 The optional Node gateway is intended to bind locally and front the Swift

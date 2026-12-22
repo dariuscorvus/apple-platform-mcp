@@ -1,5 +1,21 @@
 # In Progress
 
+## TASK-019: Update the installed app with --update
+**Priority:** P1 | **Tags:** cli, release, deployment
+
+Let the installed app replace itself with the latest signed release.
+
+### Plan
+
+- Add `--update [--check]` and `--version` to the native executable.
+- Verify the release against the installed app's designated requirement, swap
+  atomically, restart managed gateways and roll back on failure.
+- Keep it out of the MCP tool catalog; document limits.
+- Verify in macOS CI, then live on the Mac mini once a signed release exists
+  (depends on TASK-001).
+
+---
+
 ## TASK-018: Read iPhone Voice Memos through MCP
 **Priority:** P1 | **Tags:** voice-memos, read-only, remote
 

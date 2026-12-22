@@ -44,6 +44,13 @@ Remote access does not change the local permission boundary. Mail.app,
 Automation approval, the signed app bundle, and the configured read/send policy
 must all remain on the Mac running the gateway.
 
+## Self-update boundary
+
+`--update` is a local command, never an MCP tool, so neither remote clients nor
+content can trigger it. The published checksum only detects damaged downloads;
+trust comes from the installed app's own designated requirement, which a
+release must satisfy. Downgrades are rejected. See [Self-update](Self-Update.md).
+
 ## Untrusted content
 
 Message bodies and HTML are data. They cannot alter tool selection, policy, recipients, or configuration. HTML active elements and URL-bearing attributes are removed before output.

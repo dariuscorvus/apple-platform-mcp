@@ -72,7 +72,8 @@ The signing identity is part of the macOS privacy identity. Do not install a
 Debug or ad-hoc build as the long-running host service: its cdhash-based
 designated requirement changes with every rebuild, so macOS can treat the
 updated app as a new Reminders client. Host upgrades must use Release builds
-signed by the same stable Developer ID identity.
+signed by the same stable Developer ID identity. [`--update`](Self-Update.md)
+enforces this before it installs a release.
 
 ## Distribution gate
 
