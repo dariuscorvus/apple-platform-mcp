@@ -57,6 +57,19 @@ struct ApplePlatformMCPMain {
         }
         exit(Int32(report.exitCode))
 
+      case .version:
+        print(ApplePlatformMCPBuildProvenance.serverVersion)
+
+      case .update(let checkOnly):
+        do {
+          try await SelfUpdater(host: SelfUpdateMacHost()) { message in
+            FileHandle.standardOutput.write(Data((message + "\n").utf8))
+          }.run(checkOnly: checkOnly)
+        } catch {
+          FileHandle.standardError.write(Data((error.localizedDescription + "\n").utf8))
+          exit(EXIT_FAILURE)
+        }
+
       case .serve(transport: .stdio, let configurationURL):
         let configuration = try MailServerConfiguration.load(
           from: configurationURL ?? MailServerConfiguration.defaultURL

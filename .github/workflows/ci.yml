@@ -99,3 +99,6 @@ jobs:
           lipo "$app/Contents/MacOS/apple-platform-mcp" -verify_arch x86_64
           test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' "$app/Contents/Info.plist")" = "com.dariuscorvus.apple-platform-mcp"
           test "$(/usr/libexec/PlistBuddy -c 'Print :ApplePlatformMCPBuildCommit' "$app/Contents/Info.plist")" = "$GITHUB_SHA"
+          # --update compares these two; they must be bumped together.
+          test "$("$app/Contents/MacOS/apple-platform-mcp" --version)" = \
+            "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' "$app/Contents/Info.plist")"

@@ -69,6 +69,7 @@
 		95B39546ECB35E497302E15E /* Logging in Frameworks */ = {isa = PBXBuildFile; productRef = 0A83B5A35A8118DC0881260C /* Logging */; };
 		99286D87FD0829CAB2662932 /* MailSearchPredicate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72DBA4038D70EC6EFECF932A /* MailSearchPredicate.swift */; };
 		9A2BE6EF269EFD830286D267 /* ApplePlatformMCPTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 638E1187D0E8F36C8770C761 /* ApplePlatformMCPTests.swift */; };
+		17FCF4FADF321CEA455A62B8 /* SelfUpdateTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4C6DF2EF33C74016EE5281A /* SelfUpdateTests.swift */; };
 		9EDAE001150F209DD6BD0F1B /* StreamableHTTPCommandTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D185D5E2A4D96FE690DB1307 /* StreamableHTTPCommandTests.swift */; };
 		9F616261824303E81A1AEEC9 /* RemindersTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87913E7F9A6E9A09C3C23175 /* RemindersTests.swift */; };
 		A11E908F9EDCA3E32FDAB8D3 /* EventKitCalendarRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11F1427D938BCAB91F00464A /* EventKitCalendarRepository.swift */; };
@@ -85,10 +86,14 @@
 		B623D434E0A8B75D968CA668 /* NotesToolService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E43213BD7CA2F49E81B3E66 /* NotesToolService.swift */; };
 		B6DED2024D3C59767C76A3CF /* CanonicalInboxResolver.swift in Sources */ = {isa = PBXBuildFile; fileRef = 469CE91DDDB56298E26D316C /* CanonicalInboxResolver.swift */; };
 		B9D674C2A09A8115FB8ECF53 /* FilesToolService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B230C3887C52301C36BF321 /* FilesToolService.swift */; };
+		60CF0FE59AE3CA17A23B1E00 /* SelfUpdate.swift in Sources */ = {isa = PBXBuildFile; fileRef = D32AA25EFFCEBF63F92EB58E /* SelfUpdate.swift */; };
+		F2B18CFA922876A51A3F95A3 /* SelfUpdateMacHost.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0543B8D853CFF8509D0948B /* SelfUpdateMacHost.swift */; };
 		C28564219C2C3495E44EFF9D /* ServerCommand.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2B30676EDFDF38A2037F5D6 /* ServerCommand.swift */; };
 		C28E79B437C8016C4C18CE9B /* LoopbackHTTPListenerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C66852A6A52AB3437FE6E327 /* LoopbackHTTPListenerTests.swift */; };
 		C2D5C7A56BAA62ED142C0FF6 /* Mail.m in Sources */ = {isa = PBXBuildFile; fileRef = 2E2FB9C48CFCCB7649C6A5A9 /* Mail.m */; };
 		C5310A4C6D6C6F5B1B68F965 /* HTTPServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 517B820FED9B69B48281075A /* HTTPServer.swift */; };
+		0AEB8527BE54C692D72292C2 /* SelfUpdate.swift in Sources */ = {isa = PBXBuildFile; fileRef = D32AA25EFFCEBF63F92EB58E /* SelfUpdate.swift */; };
+		018694A314CBE7BC69B34FEA /* SelfUpdateMacHost.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0543B8D853CFF8509D0948B /* SelfUpdateMacHost.swift */; };
 		CB6533AFDC07C721FB2744DC /* ServerCommand.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2B30676EDFDF38A2037F5D6 /* ServerCommand.swift */; };
 		CDE77C25C6FFAFB833EF49AC /* ReminderPolicy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B6861AF9988BAC11C702AE9 /* ReminderPolicy.swift */; };
 		D01EB42297D7732A4F5D8498 /* MailSearch.m in Sources */ = {isa = PBXBuildFile; fileRef = 462938DD0C160B1EBC194D3F /* MailSearch.m */; };
@@ -148,6 +153,8 @@
 		8D0FE45735C19936A5F710C6 /* ServerConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServerConfiguration.swift; sourceTree = "<group>"; };
 		928960CF5DCD7A3C2DE83C22 /* MailSearchPredicateTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MailSearchPredicateTests.swift; sourceTree = "<group>"; };
 		9ABEF17D96B5973FBCB6A93D /* Notes.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = Notes.m; sourceTree = "<group>"; };
+		D32AA25EFFCEBF63F92EB58E /* SelfUpdate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SelfUpdate.swift; sourceTree = "<group>"; };
+		F0543B8D853CFF8509D0948B /* SelfUpdateMacHost.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SelfUpdateMacHost.swift; sourceTree = "<group>"; };
 		A2B30676EDFDF38A2037F5D6 /* ServerCommand.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServerCommand.swift; sourceTree = "<group>"; };
 		B03C097EB3884C30102B0645 /* apple-platform-mcp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "apple-platform-mcp.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		BAA264F6C73AAC5EDAD14E2B /* MailAttachmentIdentityTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MailAttachmentIdentityTests.swift; sourceTree = "<group>"; };
@@ -156,6 +163,7 @@
 		C66852A6A52AB3437FE6E327 /* LoopbackHTTPListenerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoopbackHTTPListenerTests.swift; sourceTree = "<group>"; };
 		CA3B1B62B9E0703693915A22 /* ContactsDomain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContactsDomain.swift; sourceTree = "<group>"; };
 		CD442F2AACDE9A35C0D7184B /* ReminderLifecycleMutationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderLifecycleMutationTests.swift; sourceTree = "<group>"; };
+		E4C6DF2EF33C74016EE5281A /* SelfUpdateTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SelfUpdateTests.swift; sourceTree = "<group>"; };
 		D185D5E2A4D96FE690DB1307 /* StreamableHTTPCommandTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StreamableHTTPCommandTests.swift; sourceTree = "<group>"; };
 		D46C755BE52D87AA3E8E00DE /* BoundedNewestFirstTraversal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BoundedNewestFirstTraversal.swift; sourceTree = "<group>"; };
 		D4E55630636B77E4BF2939FA /* ReminderToolService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderToolService.swift; sourceTree = "<group>"; };
@@ -213,6 +221,8 @@
 			children = (
 				2908CB2A359A023864D75F53 /* BuildProvenance.swift */,
 				33B701AAC0B6D41B43C6F183 /* Doctor.swift */,
+				D32AA25EFFCEBF63F92EB58E /* SelfUpdate.swift */,
+				F0543B8D853CFF8509D0948B /* SelfUpdateMacHost.swift */,
 				A2B30676EDFDF38A2037F5D6 /* ServerCommand.swift */,
 				8D0FE45735C19936A5F710C6 /* ServerConfiguration.swift */,
 			);
@@ -352,6 +362,7 @@
 				CD442F2AACDE9A35C0D7184B /* ReminderLifecycleMutationTests.swift */,
 				802DCC08FD703207DDF97CA2 /* ReminderMutationFoundationTests.swift */,
 				87913E7F9A6E9A09C3C23175 /* RemindersTests.swift */,
+				E4C6DF2EF33C74016EE5281A /* SelfUpdateTests.swift */,
 				D185D5E2A4D96FE690DB1307 /* StreamableHTTPCommandTests.swift */,
 				67581097C2BD591ECF52EFDC /* StreamableHTTPRoutingTests.swift */,
 				4165D4289A204B7D38912D0C /* SyntheticMailFixtureTests.swift */,
@@ -565,9 +576,12 @@
 				0FA6AA94BCE2F30B61DFD076 /* ReminderToolService.swift in Sources */,
 				9F616261824303E81A1AEEC9 /* RemindersTests.swift in Sources */,
 				535F1DC59F9D512BF3D35874 /* ScriptingBridgeMailRepository.swift in Sources */,
+				0AEB8527BE54C692D72292C2 /* SelfUpdate.swift in Sources */,
+				018694A314CBE7BC69B34FEA /* SelfUpdateMacHost.swift in Sources */,
 				CB6533AFDC07C721FB2744DC /* ServerCommand.swift in Sources */,
 				7D6F3B600AD6A6AC2E04EBB9 /* ServerConfiguration.swift in Sources */,
 				3EA016EB9DA9C2AB5E9DE44E /* StatelessHTTPTransport.swift in Sources */,
+				17FCF4FADF321CEA455A62B8 /* SelfUpdateTests.swift in Sources */,
 				9EDAE001150F209DD6BD0F1B /* StreamableHTTPCommandTests.swift in Sources */,
 				FA3A235FB783032B6B9715E2 /* StreamableHTTPRoutingTests.swift in Sources */,
 				89A7749BF21929FC58F2B5D3 /* StreamableHTTPRuntime.swift in Sources */,
@@ -615,6 +629,8 @@
 				CDE77C25C6FFAFB833EF49AC /* ReminderPolicy.swift in Sources */,
 				1DA7B39B3F507B918FD1D391 /* ReminderToolService.swift in Sources */,
 				79FAC9B98D2CB62F7EC98637 /* ScriptingBridgeMailRepository.swift in Sources */,
+				60CF0FE59AE3CA17A23B1E00 /* SelfUpdate.swift in Sources */,
+				F2B18CFA922876A51A3F95A3 /* SelfUpdateMacHost.swift in Sources */,
 				C28564219C2C3495E44EFF9D /* ServerCommand.swift in Sources */,
 				61BEEDC4886435D8EC71BB45 /* ServerConfiguration.swift in Sources */,
 				88F109BFD76F1E5960E14326 /* StatelessHTTPTransport.swift in Sources */,
