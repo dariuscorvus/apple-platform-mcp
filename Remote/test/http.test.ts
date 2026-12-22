@@ -182,7 +182,7 @@ describe("remote Streamable HTTP gateway", () => {
 describe("scoped Apple connections", () => {
   const names = APPLE_AREAS.map((area) => `${area.toolPrefix}fixture`);
   for (const kind of ["cloudflare", "token"] as const) {
-    it(`isolates all six catalogs and calls with ${kind} authentication, retaining legacy compatibility`, async () => {
+    it(`isolates every area catalog and calls with ${kind} authentication, retaining legacy compatibility`, async () => {
       const backend = new FakeBackend([...names, "unknown_fixture"]);
       const running = await startHttpServer(tokenConfig(kind === "cloudflare" ? {
         auth: { kind, teamDomain: "team.cloudflareaccess.com", audience: "audience" },

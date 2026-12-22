@@ -1,5 +1,20 @@
 # In Progress
 
+## TASK-018: Read iPhone Voice Memos through MCP
+**Priority:** P1 | **Tags:** voice-memos, read-only, remote
+
+Expose Voice Memos recordings that iCloud syncs from the iPhone as a read-only
+`voicememos_` area with transcripts, behind `/apple/voicememos`.
+
+### Plan
+
+- Read a private snapshot of `CloudRecordings.db`; detect columns at runtime.
+- Extract Apple's embedded `tsrp` transcript from the audio `moov` atom only.
+- Add list/search/get tools, gateway area, doctor check, docs and tests.
+- Verify in macOS CI, then a live smoke on the Mac mini with Full Disk Access.
+
+---
+
 ## TASK-001: Sign and notarize the release-candidate artifact
 **Priority:** P0 | **Tags:** release, signing, notarization
 

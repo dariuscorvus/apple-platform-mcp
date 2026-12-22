@@ -88,6 +88,12 @@ public enum ApplePlatformMCPDoctor {
         name: "contacts_usage_description", status: usage?.isEmpty == false ? .pass : .fail,
         detail: usage?.isEmpty == false
           ? "NSContactsUsageDescription is present." : "NSContactsUsageDescription is missing."))
+    let voiceMemos = SQLiteVoiceMemosRepository.accessStatus()
+    checks.append(
+      .init(
+        name: "voice_memos_access", status: voiceMemos == "readable" ? .pass : .warning,
+        detail: "Voice Memos library: " + voiceMemos
+          + ". Reading synced recordings requires Full Disk Access for the app host."))
     let calendar = EventKitCalendarRepository.currentAuthorizationStatus()
     checks.append(
       .init(

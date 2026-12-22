@@ -15,7 +15,13 @@ The bundle contains:
 - `NSRemindersUsageDescription` for the macOS 13 EventKit fallback
 - `com.apple.security.automation.apple-events`
 - no Accessibility entitlement
-- no Full Disk Access requirement
+- no Full Disk Access requirement for Mail, Reminders, Notes, Calendar, Contacts or iCloud Drive
+
+Voice Memos is the exception: macOS has no Voice Memos scripting or framework
+API, and its synced library lives in a protected group container. Grant Full
+Disk Access to the signed `Apple Platform MCP` host only if the Voice Memos
+tools are wanted; without it they fail with `voiceMemosPermissionRequired` and
+every other area is unaffected. `doctor` reports `voice_memos_access`.
 
 The Release configuration enables Hardened Runtime. `doctor` fails a signed distribution build that lacks Hardened Runtime or the Apple Events entitlement.
 

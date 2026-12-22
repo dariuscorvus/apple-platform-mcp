@@ -219,7 +219,7 @@ struct ContactsDomainTests {
   }
 }
 
-private actor ContactsEmptyMailRepository: MailRepository {
+actor ContactsEmptyMailRepository: MailRepository {
   func listAccounts(includeDisabled: Bool) async throws -> [MailAccountModel] { [] }
   func listMailboxes(accountID: AccountReference, includeCounts: Bool) async throws -> [Mailbox] {
     []

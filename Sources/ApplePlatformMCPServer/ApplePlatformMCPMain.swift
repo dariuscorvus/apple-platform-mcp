@@ -83,7 +83,10 @@ struct ApplePlatformMCPMain {
             repository: EventKitCalendarRepository(), policy: configuration.calendarPolicy,
             journal: CalendarCreationJournal(url: configuration.calendarJournalURL),
             maxResults: configuration.maxResults, maxBodyBytes: configuration.maxBodyBytes),
-          configuration: configuration
+          configuration: configuration,
+          voiceMemosService: VoiceMemosToolService(
+            repository: SQLiteVoiceMemosRepository(), maxResults: configuration.maxResults,
+            maxTranscriptBytes: configuration.maxBodyBytes)
         ).run()
 
       case .serve(
@@ -114,7 +117,10 @@ struct ApplePlatformMCPMain {
             repository: EventKitCalendarRepository(), policy: configuration.calendarPolicy,
             journal: CalendarCreationJournal(url: configuration.calendarJournalURL),
             maxResults: configuration.maxResults, maxBodyBytes: configuration.maxBodyBytes),
-          configuration: configuration
+          configuration: configuration,
+          voiceMemosService: VoiceMemosToolService(
+            repository: SQLiteVoiceMemosRepository(), maxResults: configuration.maxResults,
+            maxTranscriptBytes: configuration.maxBodyBytes)
         ).makeServer()
         let runtime = ApplePlatformMCPStreamableHTTPRuntime(
           server: server,
